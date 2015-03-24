@@ -24,7 +24,7 @@ sample commit messages :
 
 ## Code conventions 
 
-> Please Do **NOT** Use GEdit to edit the files , if you really want to use it search how to disable it’s Auto-saving functionality , OR delete the files that it generates after finishing and before committing ' the files that ends with ~ '
+> Please Do **NOT** Use GEdit to edit the files , if you really want to use it search how to [disable](http://askubuntu.com/questions/83026/prevent-gedit-from-creating-files-with-the-tilde-suffix) it’s Auto-saving functionality , OR delete the files that it generates after finishing and before committing ' the files that ends with ~ '
 
 **HTML , CSS , JS :**
 
