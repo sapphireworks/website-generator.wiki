@@ -13,6 +13,9 @@ you are working on issue #15 , you are fixing it in 3 commits , each one should 
 
 sample commit messages : 
 
-`#15 : Adding image-col to the main image group`
-`#15 : Adding new Bandicoot to cover more wumpa`
-`Fixes # 15 : Clearing Wupma Fruits`
+`#15 : Adding image-col to the main image group`  
+
+`#15 : Adding new Bandicoot to cover more wumpa`  
+
+`Fixes # 15 : Clearing Wupma Fruits`  
+
