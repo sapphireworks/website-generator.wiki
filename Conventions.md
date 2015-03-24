@@ -62,11 +62,10 @@ Example :
 * Multiple selectors in one rule ? seperate on new lines
 Example :
 
-    h1,
-    h2,
-    h3 {
-     // styling here
-     // more styling
-    }
-
+        h1,
+        h2,
+        h3 {
+         // styling here
+         // more styling
+        }
 
