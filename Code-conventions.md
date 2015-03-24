@@ -1,4 +1,4 @@
-#Code conventions
+#Conventions :heart: 
 
 ##Git : 
 
