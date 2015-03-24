@@ -19,3 +19,54 @@ sample commit messages :
 
 `Fixes # 15 : Clearing Wupma Fruits`  
 
+
+***
+
+## Code conventions 
+
+> Please Do **NOT** Use GEdit to edit the files , if you really want to use it search how to disable it’s Auto-saving functionality , OR delete the files that it generates after finishing and before committing ' the files that ends with ~ '
+
+**HTML , CSS , JS :**
+
+> Indent size = 2 spaces in all of the following ? what about making your tab size = 2 ;)
+
+###HTML
+
+**config**
+
+* End the file with a blank line
+* Do NOT indent <head> and <body>
+* indent size : 2
+* indent character : space
+* If asked … max preserve new lines ⇒ 10
+* If needed in config … [ a,sub,sup,b,i,u ] are not formatted
+* line length ⇒ 250
+
+**Code**
+
+Comment the end of the main divs , sections , … etc with the name of it’s class(es)
+
+Example :
+
+    <div class=’container sapphired’>
+	    // Some html
+    </div>
+    <!-- end of container sapphired -->
+
+
+###CSS
+
+**config**
+
+* New line between rules
+* Multiple selectors in one rule ? seperate on new lines
+Example :
+
+    h1,
+    h2,
+    h3 {
+     // styling here
+     // more styling
+    }
+
+
