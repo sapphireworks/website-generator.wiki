@@ -1,8 +1,9 @@
 #Conventions :heart: 
+Please follow up those conventions while contributing to our repo , Thank you ;)
 
-##Git : 
+##Git 
 
-###Commit messages : 
+**Commit messages**
 
 * Please use present tense messages (i.e Adds/Adding ...)
 * When you are working on an issue you **MUST** reference it in your commit message
