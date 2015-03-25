@@ -1,4 +1,4 @@
-#Conventions :heart: 
+![](http://jarederickson.com/wp-content/uploads/2012/01/love-the-process-jared-erickson.jpg)#Conventions :heart: 
 Please follow up those conventions while contributing to our repo , Thank you ;)
 
 ##Git 
