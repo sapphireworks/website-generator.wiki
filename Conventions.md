@@ -26,10 +26,14 @@ sample commit messages :
 
 Till now we have the following main branches : 
 
-**master** -default-
-development
-front-end
-back-end
+**master** -default-  
+
+development  
+
+front-end  
+
+back-end  
+
 
 development branch is used to merge any features that are **needed** to be shared between the **front-end** and **back-end** branches _Or any other main branches added later_ but not fully completed to be deployed on master
 
