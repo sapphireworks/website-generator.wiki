@@ -4,7 +4,7 @@ Please follow up those conventions while contributing to our repo , Thank you ;)
 
 ##Git 
 
-**Commit messages**
+###Commit messages
 
 * Please use present tense messages (i.e Adds/Adding ...)
 * When you are working on an issue you **MUST** reference it in your commit message
@@ -20,7 +20,7 @@ sample commit messages :
 
 `Fixes # 15 : Clearing Wupma Fruits`  
 
-**Branching**
+###Branching
 
 > All the merges are done using **pull requests** , please don't merge through the terminal's merge command
 
@@ -40,6 +40,18 @@ development branch is used to merge any features that are **needed** to be share
 It's also used to fix merging conflicts if any was appeared during merging
 
 While you are working on one of the **main branches** you are free to branch whenever you are fixing an issue , adding a new feature or fixing a bug ... merge back to the main branch whenever you finish your work ... please do **NOT** push your commits directly to the main branch
+
+###Issues
+
+Dealing with issues is somehow ... [cute](http://geniusbeauty.com/wp-content/uploads/2007/10/very_cute_little_squirrel.jpg)
+
+The main issues are the main stories/features in the projects however sub issues can spawn referencing the main issue [ fixing a bug , enhancement , sub-feature , ... etc ] 
+
+To target an issue we have 2 approaches 
+
+1/ if you are going to fix the issue in a short way [ 1-3 commit(s) max] then you could reference it from the commit messages directly
+
+2/ if the issue seems to be solved in 3 or more commits then _please_ use normal commit messages and when you finish fixing the issue try to **reference the issue in your last commit** , then when you create the pull request you **MUST** reference the issue there , hence the pull request contains all the info about the fix and it's mentioned in the issue for later referencing .
 
 ***
 
