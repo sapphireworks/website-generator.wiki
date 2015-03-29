@@ -49,9 +49,9 @@ The main issues are the main stories/features in the projects however sub issues
 
 To target an issue we have 2 approaches 
 
-1/ if you are going to fix the issue in a short way [ 1-3 commit(s) max] then you could reference it from the commit messages directly
+1. if you are going to fix the issue in a short way [ 1-3 commit(s) max] then you could reference it from the commit messages directly
 
-2/ if the issue seems to be solved in 3 or more commits then _please_ use normal commit messages and when you finish fixing the issue try to **reference the issue in your last commit** , then when you create the pull request you **MUST** reference the issue there , hence the pull request contains all the info about the fix and it's mentioned in the issue for later referencing .
+2. if the issue seems to be solved in 3 or more commits then _please_ use normal commit messages and when you finish fixing the issue try to **reference the issue in your last commit** , then when you create the pull request you **MUST** reference the issue there , hence the pull request contains all the info about the fix and it's mentioned in the issue for later referencing .
 
 ***
 
