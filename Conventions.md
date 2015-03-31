@@ -79,14 +79,33 @@ To target an issue we have 2 approaches
 
 **Code**
 
-Comment the end of the main divs , sections , … etc with the name of it’s class(es)
+Comment the end of the **main** divs , sections , … etc with the name of it’s class(es)
 
-Example :
+Comment the beginning of each element in the main element , specially if there is a repeating snippet that represents the core of the element(s)
 
-    <div class=’container sapphired’>
-	    // Some html
-    </div>
-    <!-- end of container sapphired -->
+**Example** :
+
+    <section class='article-section'>
+      <div class='container sapphired'>
+
+        <!-- Shiny article with paragraph-->
+        <div class="col-md-6">
+          <div class="shiny-text">
+            //some divs and tags representing a box,article or whatever
+          </div>
+        </div>
+
+        <!-- Shiny article with paragraph-->
+        <div class="col-md-6">
+          <div class="shiny-text">
+            //some divs and tags representing a box,article or whatever
+          </div>
+        </div>
+
+      </div>
+      <!-- end of container sapphired -->
+    </section>
+    <!-- end of article-section -->
 
 
 ###CSS
