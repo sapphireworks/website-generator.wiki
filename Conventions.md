@@ -68,7 +68,9 @@ To target an issue we have 2 approaches
 **config**
 
 * End the file with a blank line
-* Do NOT indent <head> and <body>
+* Do NOT indent `<head>` and `<body>`   
+
+ > For `.erb` files there is no body/head tags , do not to indent the root tags - and all the tags in their same level  
 * indent size : 2
 * indent character : space
 * If asked … max preserve new lines ⇒ 10
