@@ -41,6 +41,13 @@ It's also used to fix merging conflicts if any was appeared during merging
 
 While you are working on one of the **main branches** you are free to branch whenever you are fixing an issue , adding a new feature or fixing a bug ... merge back to the main branch whenever you finish your work ... please do **NOT** push your commits directly to the main branch
 
+**The branching procedure : **
+
+* checkout the main branch that you want to branch from
+* pull the latest updates and sync it with remote
+* branch from it giving a descriptive name
+* merge back **using pull requests** whenever it's done and reviewed
+
 ###Issues
 
 Dealing with issues is somehow ... [cute](http://geniusbeauty.com/wp-content/uploads/2007/10/very_cute_little_squirrel.jpg)
