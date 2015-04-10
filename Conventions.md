@@ -30,16 +30,7 @@ Till now we have the following main branches :
 
 development  
 
-front-end  
-
-back-end  
-
-
-development branch is used to merge any features that are **needed** to be shared between the **front-end** and **back-end** branches _Or any other main branches added later_ but not fully completed to be deployed on master
-
-It's also used to fix merging conflicts if any was appeared during merging
-
-While you are working on one of the **main branches** you are free to branch whenever you are fixing an issue , adding a new feature or fixing a bug ... merge back to the main branch whenever you finish your work ... please do **NOT** push your commits directly to the main branch
+Branch from development and merge back to it whenever you finish your _desired functionality_  , will merge back to master whenever the development is stable enough and contains new features ready
 
 **The branching procedure :**
 
